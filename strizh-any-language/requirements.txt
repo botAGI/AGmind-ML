@@ -1,0 +1,8 @@
+# the versions of our run, Python 3.12, Linux, CUDA 13.2
+torch==2.15.0
+transformers==5.27.1
+sentence-transformers==6.3.0
+tokenizers==0.23.3
+huggingface-hub==2.7.0
+numpy==2.5.5
+pyarrow==27.0.0
